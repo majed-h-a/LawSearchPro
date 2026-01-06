@@ -1,0 +1,8 @@
+{
+  "name": "Copy of LawSearchPro",
+  "description": "Professional Web-Based Legal Intelligence Platform (SaaS). Real-time search, AI analysis, and practice management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
